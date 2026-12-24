@@ -6,9 +6,9 @@ class Ldx < Formula
   # hash of that tag's GitHub-built archive. The all-zeros sha256 below is a
   # placeholder: an unbumped formula fails the checksum check on install,
   # so a release can never half-install.
-  url "https://github.com/roguexz/dev-rig/archive/refs/tags/0.10.2.tar.gz"
-  version "0.10.2"
-  sha256 "c29e1d5570adf09b12087f1f764ae31945e7d240b6e945ba2aac9b51b2cd1731"
+  url "https://github.com/roguexz/dev-rig/archive/refs/tags/0.11.0.tar.gz"
+  version "0.11.0"
+  sha256 "c0edfef156980db10223cd605de0465a24ff54fdbd14ff36c352d757d08173db"
   head "https://github.com/roguexz/dev-rig.git", branch: "main"
 
   depends_on "bash" # the scripts require bash 4+; macOS ships 3.2
