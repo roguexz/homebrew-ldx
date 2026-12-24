@@ -8,7 +8,7 @@ class Ldx < Formula
   # so a release can never half-install.
   url "https://github.com/roguexz/dev-rig/archive/refs/tags/0.10.2.tar.gz"
   version "0.10.2"
-  sha256 "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  sha256 "c29e1d5570adf09b12087f1f764ae31945e7d240b6e945ba2aac9b51b2cd1731"
   head "https://github.com/roguexz/dev-rig.git", branch: "main"
 
   depends_on "bash" # the scripts require bash 4+; macOS ships 3.2
